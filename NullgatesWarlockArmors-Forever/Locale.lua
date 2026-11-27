@@ -1,4 +1,4 @@
--- Nullgate's Armors: text lookup. Every user-facing string goes through ns.L["English text"].
+-- Nullgate's Warlock Armors: text lookup. Every user-facing string goes through ns.L["English text"].
 -- Language packs (Locales\<code>.lua) register a table keyed by the English text; a missing
 -- key falls back to English. The game's own language is used automatically ("auto"); the
 -- Language setting can pick any registered language instead (it applies after /reload).

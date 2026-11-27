@@ -1,4 +1,4 @@
--- Nullgate's Armors: 한국어 (koKR). Keys are the English text.
+-- Nullgate's Warlock Armors: 한국어 (koKR). Keys are the English text.
 local _, ns = ...
 
 ns.RegisterLanguagePack("koKR", "한국어", {

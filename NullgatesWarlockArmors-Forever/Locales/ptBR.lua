@@ -1,4 +1,4 @@
--- Nullgate's Armors: Português (Brasil) (ptBR). Keys are the English text.
+-- Nullgate's Warlock Armors: Português (Brasil) (ptBR). Keys are the English text.
 local _, ns = ...
 
 ns.RegisterLanguagePack("ptBR", "Português (Brasil)", {

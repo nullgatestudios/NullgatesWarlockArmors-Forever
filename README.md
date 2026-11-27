@@ -1,8 +1,8 @@
-# Nullgate's Armors - Forever
+# Nullgate's Warlock Armors - Forever
 
 > **Status: beta** (1.0.0-beta.1). Looking for warlocks to test it. See [CHANGELOG.md](CHANGELOG.md).
 
-**Nullgate's Armors** is a warlock addon for **World of Warcraft: Forever**. It keeps your armor up and shares Unending Breath and Detect Invisibility between every warlock running it. It's also a module of [Nullgate's Buffs](https://github.com/nullgatestudios/NullgatesBuffs-Forever).
+**Nullgate's Warlock Armors** is a warlock addon for **World of Warcraft: Forever**. It keeps your armor up and shares Unending Breath and Detect Invisibility between every warlock running it. It's also a module of [Nullgate's Buffs](https://github.com/nullgatestudios/NullgatesBuffs-Forever).
 
 ## How It Works
 

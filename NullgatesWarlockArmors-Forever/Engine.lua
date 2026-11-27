@@ -1,4 +1,4 @@
--- Nullgate's Armors: the assignment engine. Every warlock running the addon calls Engine.Assign with
+-- Nullgate's Warlock Armors: the assignment engine. Every warlock running the addon calls Engine.Assign with
 -- the same inputs and gets the same plan, so no negotiation is needed. Pure: no game calls.
 --
 -- The group is split into slots: the whole party, or each raid group. For every buff, the warlocks who

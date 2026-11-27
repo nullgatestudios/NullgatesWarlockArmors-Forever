@@ -1,4 +1,4 @@
--- Nullgate's Armors: 简体中文 (zhCN). Keys are the English text.
+-- Nullgate's Warlock Armors: 简体中文 (zhCN). Keys are the English text.
 local _, ns = ...
 
 ns.RegisterLanguagePack("zhCN", "简体中文", {

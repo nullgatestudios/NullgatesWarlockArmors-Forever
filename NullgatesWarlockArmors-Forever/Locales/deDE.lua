@@ -1,4 +1,4 @@
--- Nullgate's Armors: Deutsch (deDE). Keys are the English text.
+-- Nullgate's Warlock Armors: Deutsch (deDE). Keys are the English text.
 local _, ns = ...
 
 ns.RegisterLanguagePack("deDE", "Deutsch", {

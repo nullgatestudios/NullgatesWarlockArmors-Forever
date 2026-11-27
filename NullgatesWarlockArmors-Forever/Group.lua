@@ -1,4 +1,4 @@
--- Nullgate's Armors: the group, the warlock buffs on each member (and your armor), and the hidden addon
+-- Nullgate's Warlock Armors: the group, the warlock buffs on each member (and your armor), and the hidden addon
 -- messages warlocks running the addon share (what they know and have switched on).
 local _, ns = ...
 

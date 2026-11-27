@@ -1,5 +1,0 @@
-<Bindings>
-    <!-- Secure click bindings -->
-    <Binding name="CLICK NullgatesArmorsTopUp:LeftButton" header="NULLGATESARMORS"/>
-    <Binding name="CLICK NullgatesArmorsArmor:LeftButton"/>
-</Bindings>

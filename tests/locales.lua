@@ -1,4 +1,4 @@
--- Nullgate's Armors: every language pack translates every string the code uses,
+-- Nullgate's Warlock Armors: every language pack translates every string the code uses,
 -- with the same %s/%d placeholders in the same order, and language selection works.
 -- Run from the repository root:  lua tests/locales.lua
 
@@ -6,7 +6,7 @@ local source = debug.getinfo(1, "S").source or ""
 local script = source:match("^@(.*)$") or "tests/locales.lua"
 local scriptDir = script:match("^(.*)[/\\][^/\\]*$") or "."
 local repo = scriptDir:match("^(.*)[/\\][^/\\]*$") or "."
-local folder = "NullgatesArmors-Forever"
+local folder = "NullgatesWarlockArmors-Forever"
 local root = repo .. "/" .. folder .. "/"
 
 local checks, failures = 0, 0

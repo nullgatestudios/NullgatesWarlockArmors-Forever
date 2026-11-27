@@ -1,4 +1,4 @@
--- Nullgate's Armors: 繁體中文 (zhTW). Keys are the English text.
+-- Nullgate's Warlock Armors: 繁體中文 (zhTW). Keys are the English text.
 local _, ns = ...
 
 ns.RegisterLanguagePack("zhTW", "繁體中文", {

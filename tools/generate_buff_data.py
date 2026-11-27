@@ -18,7 +18,7 @@ import urllib.request
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "NullgatesArmors-Forever", "Data", "Buffs.lua")
+OUT = os.path.join(ROOT, "NullgatesWarlockArmors-Forever", "Data", "Buffs.lua")
 TABLES = ("SpellName", "SpellLevels", "SpellMisc", "SpellDuration", "SkillLineAbility")
 WARLOCK_LINES = {"355", "354", "593"}  # Affliction, Demonology, Destruction
 BUFFS = [("breath", "Unending Breath"), ("invisibility", "Detect Invisibility")]

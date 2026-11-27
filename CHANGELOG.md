@@ -1,6 +1,6 @@
-# Changelog - Nullgate's Armors (Forever)
+# Changelog - Nullgate's Warlock Armors (Forever)
 
-All notable changes to **Nullgate's Armors - Forever** are documented below.
+All notable changes to **Nullgate's Warlock Armors - Forever** are documented below.
 
 ## [1.0.0-beta.1] - 2026-11-27: First Beta
 
@@ -19,4 +19,4 @@ The first test version, looking for warlocks to try it out. Everything below is 
 ### Good to know
 
 - Soulstones and Healthstones stay with Nullgate's Shards & Stones.
-- Armors is also a module of **Nullgate's Buffs**. If both are installed, Armors runs and they share your settings.
+- Warlock Armors is also a module of **Nullgate's Buffs**. If both are installed, Warlock Armors runs and they share your settings.

@@ -1,4 +1,4 @@
--- Nullgate's Armors: Español (esES). Keys are the English text.
+-- Nullgate's Warlock Armors: Español (esES). Keys are the English text.
 local _, ns = ...
 
 ns.RegisterLanguagePack("esES", "Español", {

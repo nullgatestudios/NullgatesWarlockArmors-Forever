@@ -1,4 +1,4 @@
--- Nullgate's Armors: Italiano (itIT). Keys are the English text.
+-- Nullgate's Warlock Armors: Italiano (itIT). Keys are the English text.
 local _, ns = ...
 
 ns.RegisterLanguagePack("itIT", "Italiano", {

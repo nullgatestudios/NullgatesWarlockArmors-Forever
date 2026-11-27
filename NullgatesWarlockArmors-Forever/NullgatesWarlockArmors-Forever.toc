@@ -1,13 +1,13 @@
 ## Interface: 16001
-## Title: |cff00c0ffNullgate's Armors|r - |cffffd100Forever|r
+## Title: |cff00c0ffNullgate's Warlock Armors|r - |cffffd100Forever|r
 ## Notes: Warlock buffs: your armor, plus Unending Breath and Detect Invisibility shared between warlocks, with party frames and a smart macro.
 ## Author: Nullgate Studios
 ## Version: 1.0.0-beta.1
 ## IconTexture: Interface\Icons\Spell_Shadow_RagingScream
-## SavedVariablesPerCharacter: NullgatesArmorsDB
+## SavedVariablesPerCharacter: NullgatesWarlockArmorsDB
 ## OptionalDeps: NullgatesAddonConfig-Forever
 ## X-License: Restricted - Source Available (All Rights Reserved, No Derivatives)
-## X-Website: https://github.com/nullgatestudios/NullgatesArmors-Forever
+## X-Website: https://github.com/nullgatestudios/NullgatesWarlockArmors-Forever
 
 Locale.lua
 Locales\deDE.lua

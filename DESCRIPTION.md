@@ -1,4 +1,4 @@
-**Nullgate's Armors** is a warlock addon for **World of Warcraft: Forever**. It keeps your armor up, **Fel Armor**, **Demon Armor** or **Demon Skin**, and keeps **Unending Breath** and **Detect Invisibility** on your group at the right rank, sharing the work automatically with every other warlock running the addon.
+**Nullgate's Warlock Armors** is a warlock addon for **World of Warcraft: Forever**. It keeps your armor up, **Fel Armor**, **Demon Armor** or **Demon Skin**, and keeps **Unending Breath** and **Detect Invisibility** on your group at the right rank, sharing the work automatically with every other warlock running the addon.
 
 > **Beta:** this is an early test version and we're looking for warlocks to try it. If something doesn't work, run `/narmor check`, then send us the results with a short description.
 
@@ -56,21 +56,21 @@ All 10 languages the game client runs in:
 - 简体中文 (Simplified Chinese)
 - 繁體中文 (Traditional Chinese)
 
-The addon uses your game's language automatically. You can switch at any time in the settings; it applies after a `/reload`. The translations were made with machine assistance, so some wording may not be quite right. Corrections are welcome: send a message here on CurseForge or [report on our website](https://nullgatestudios.com/report?addon=armors).
+The addon uses your game's language automatically. You can switch at any time in the settings; it applies after a `/reload`. The translations were made with machine assistance, so some wording may not be quite right. Corrections are welcome: send a message here on CurseForge or [report on our website](https://nullgatestudios.com/report?addon=warlock-armors).
 
 ---
 
 ## Installation
 
 1. Download the latest release.
-2. Extract the `NullgatesArmors-Forever` folder into the `Interface\AddOns` folder of your World of Warcraft: Forever installation.
+2. Extract the `NullgatesWarlockArmors-Forever` folder into the `Interface\AddOns` folder of your World of Warcraft: Forever installation.
 3. Log in on a warlock and type `/narmor config`.
 
 ---
 
 ## Good to Know
 
-- **Also in Nullgate's Buffs:** Armors is part of the all-in-one **Nullgate's Buffs**. If you have both, Armors runs and they share your settings.
+- **Also in Nullgate's Buffs:** Warlock Armors is part of the all-in-one **Nullgate's Buffs**. If you have both, Warlock Armors runs and they share your settings.
 - **Soulstones and Healthstones** are handled by **Nullgate's Shards & Stones**.
 - **Spells can't be changed during combat.** If a target changes mid-fight, your bar updates as soon as combat ends.
 - Buffs from warlocks without the addon count too: the addon won't recast a buff someone else already put up.

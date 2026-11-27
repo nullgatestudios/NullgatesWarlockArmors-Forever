@@ -1,4 +1,4 @@
--- Nullgate's Armors: Русский (ruRU). Keys are the English text.
+-- Nullgate's Warlock Armors: Русский (ruRU). Keys are the English text.
 local _, ns = ...
 
 ns.RegisterLanguagePack("ruRU", "Русский", {

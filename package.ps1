@@ -1,7 +1,7 @@
 <#
-    Packaging script for Nullgate's Armors - Forever
+    Packaging script for Nullgate's Warlock Armors - Forever
 
-    Runs the tests, then builds zips\NullgatesArmors-Forever-<version>.zip with the
+    Runs the tests, then builds zips\NullgatesWarlockArmors-Forever-<version>.zip with the
     version read from the .toc. The zip is built by .github\scripts\curseforge.py, the
     same script the CurseForge workflow uses, so a local zip matches a released one.
 
@@ -15,7 +15,7 @@ param (
 
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
-$toc = Join-Path $root "NullgatesArmors-Forever\NullgatesArmors-Forever.toc"
+$toc = Join-Path $root "NullgatesWarlockArmors-Forever\NullgatesWarlockArmors-Forever.toc"
 
 if ($Version) {
     if ($Version -notmatch '^\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?$') { throw "Version '$Version' is not MAJOR.MINOR.PATCH" }

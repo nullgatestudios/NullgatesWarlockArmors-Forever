@@ -1,4 +1,4 @@
--- Nullgate's Armors: Français (frFR). Keys are the English text.
+-- Nullgate's Warlock Armors: Français (frFR). Keys are the English text.
 local _, ns = ...
 
 ns.RegisterLanguagePack("frFR", "Français", {

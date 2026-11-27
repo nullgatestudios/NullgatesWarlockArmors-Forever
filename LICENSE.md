@@ -1,4 +1,4 @@
-# Nullgate's Armors - Source-Available Restricted License
+# Nullgate's Warlock Armors - Source-Available Restricted License
 
 Copyright (c) 2026 Nullgate Studios. All rights reserved.
 

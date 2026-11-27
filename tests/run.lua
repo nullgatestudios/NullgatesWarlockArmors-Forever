@@ -1,13 +1,13 @@
--- Nullgate's Armors: tests for the buff data and the assignment engine.
+-- Nullgate's Warlock Armors: tests for the buff data and the assignment engine.
 -- Run from the repository root:  lua tests/run.lua   (Lua 5.1 or newer)
 
 local source = debug.getinfo(1, "S").source or ""
 local script = source:match("^@(.*)$") or "tests/run.lua"
 local scriptDir = script:match("^(.*)[/\\][^/\\]*$") or "."
-local root = (scriptDir:match("^(.*)[/\\][^/\\]*$") or ".") .. "/NullgatesArmors-Forever/"
+local root = (scriptDir:match("^(.*)[/\\][^/\\]*$") or ".") .. "/NullgatesWarlockArmors-Forever/"
 
 local ns = {}
-local function Load(file) assert(loadfile(root .. file), "cannot load " .. file)("NullgatesArmors-Forever", ns) end
+local function Load(file) assert(loadfile(root .. file), "cannot load " .. file)("NullgatesWarlockArmors-Forever", ns) end
 Load("Data/Buffs.lua")
 Load("Engine.lua")
 local E = ns.Engine
