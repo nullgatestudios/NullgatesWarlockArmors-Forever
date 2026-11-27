@@ -2,7 +2,7 @@
 ## Title: |cff00c0ffNullgate's Warlock Armors|r - |cffffd100Forever|r
 ## Notes: Warlock buffs: your armor, plus Unending Breath and Detect Invisibility shared between warlocks, with party frames and a smart macro.
 ## Author: Nullgate Studios
-## Version: 1.0.0-beta.1
+## Version: 1.0.0-beta.2
 ## X-Curse-Project-ID: 1836215
 ## IconTexture: Interface\Icons\Spell_Shadow_RagingScream
 ## SavedVariablesPerCharacter: NullgatesWarlockArmorsDB

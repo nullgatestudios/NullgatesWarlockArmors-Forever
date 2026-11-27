@@ -2,6 +2,12 @@
 
 All notable changes to **Nullgate's Warlock Armors - Forever** are documented below.
 
+## [1.0.0-beta.2] - 2026-11-27
+
+### New
+
+- **The smart macro puts on your armor.** When your armor is missing or has less than a minute left, the macro casts it on you. A friendly target still comes first; your group's Top Up comes after your armor.
+
 ## [1.0.0-beta.1] - 2026-11-27: First Beta
 
 The first test version, looking for warlocks to try it out. Everything below is built and tested outside the game, but not yet on a real warlock, so please report anything that doesn't work.

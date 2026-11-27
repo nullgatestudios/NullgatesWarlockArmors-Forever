@@ -11,7 +11,7 @@
 - **Shared between warlocks:** every warlock running the addon works out the same plan with no setup. In a party each buff goes to one warlock; in a raid the groups are split between warlocks.
 - **Party frames:** your bar shows a row per party member (or per raid group) with the time left. Click a row to cast.
 - **Top Up:** one button, or key binding, for whoever needs a buff next.
-- **Smart macro:** one action-bar button that buffs your friendly target, or tops up your group when you have none.
+- **Smart macro:** one action-bar button that buffs your friendly target, puts on your armor when it's missing or running out, and otherwise tops up your group.
 - **Accurate durations:** read from the Forever client (armors 30 minutes, Unending Breath and Detect Invisibility 10 minutes).
 - **Plan window** with an **Announce** button, and **settings** in their own window or inside Nullgate's Addon Config.
 
